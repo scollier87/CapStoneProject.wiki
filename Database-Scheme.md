@@ -1,0 +1,1 @@
+![db_schema](https://babysittingneeds.s3.us-west-1.amazonaws.com/Screen+Shot+2021-09-21+at+8.45.27+AM.png)
