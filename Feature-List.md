@@ -1,6 +1,6 @@
 ## Event
 - Users can create an event.
-- Users can create an event.
+- Users can read an event.
 - Users can update an event.
 - Users can delete an event.
 
