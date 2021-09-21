@@ -13,9 +13,8 @@
 ### Acceptance Criteria
 * Users will be able to book another user's event by clicking a (+) under the current events page.
 
-## As a logged in user, I want to be able to edit and or delete a booking.
+## As a logged in user, I want to be able to  delete a booking.
 ### Acceptance Criteria
-* Users will be able to click an edit (pencil) button next to an event they would like to edit....
 * Users will be able to delete an event by clicking on the delete (trashcan) button.
 
 ## As a logged in user, I want to be able to write a review for a parent or a sitter, not my own.
